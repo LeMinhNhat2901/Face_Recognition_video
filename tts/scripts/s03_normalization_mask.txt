@@ -1,0 +1,21 @@
+After finding the iris, we face a new problem. How do you compare a ring-shaped texture across two different photos? The iris is a ring. But computers love organized data. So the computer looks at this circular structure and quietly asks:
+
+"Can I turn you into a rectangle?" And the answer is yes. We slice the iris by angle. Then we unwrap it into a flat strip. Like cutting open a rubber ring and stretching it into a rectangular carpet. Instead of asking where a pixel is on the original image, we ask two simpler questions. r,
+
+the position from the pupil boundary to the outer iris boundary, and theta, the angle around the eye. On screen, this gets a compact name: I of x y becomes I of r theta. The result is that a curved iris region becomes a normalized rectangular strip. This matters a lot. Because your pupil does not stay the same size.
+
+In bright light, it contracts. In darkness, it expands. But the algorithm does not want every change in pupil size to completely distort the iris pattern. By mapping the iris into a normalized coordinate system, different images of the same iris become easier to compare. But there is another very human problem.
+
+People do not always look straight into the camera. Sometimes the eye is off-axis. When that happens, circles may appear as ellipses. So the visual idea is: a circle in three dimensions becomes an ellipse in the image. A few coefficients from that ellipse give a short estimate of the gaze angle.
+
+The formula only needs to appear briefly. It is a bonus detail, not the main pipeline. Then an affine transformation makes the eye appear closer to a frontal view. In other words, the algorithm sees your side-eye and says:
+
+"Do not worry. I will correct that." Then comes the final villain of this stage.
+
+Eyelashes.
+
+Eyelashes may look great in a portrait. But in iris recognition, they are noise. If eyelashes cover the iris and we encode them, the IrisCode would contain information from the eyelashes, not from the iris. So the algorithm uses statistics. It examines the intensity histogram of the iris region.
+
+If there is an unusual dark cluster of pixels, that may indicate eyelashes or occlusion. Those pixels are added to a mask. A mask simply says: "This region is suspicious. Do not trust it." So after this step, we have three things. A correctly segmented iris. A normalized iris strip.
+
+And a mask that tells us which regions should be ignored. Now we are ready to turn the eye into code.

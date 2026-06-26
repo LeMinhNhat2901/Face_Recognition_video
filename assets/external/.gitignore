@@ -1,0 +1,15 @@
+# Keep downloaded media out of git unless explicitly needed.
+# The filenames are documented in README.md and credits.csv.
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.ogg
+!README.md
+!credits.csv
+!.gitignore
+!.gitkeep

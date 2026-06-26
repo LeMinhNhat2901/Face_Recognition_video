@@ -1,0 +1,29 @@
+﻿Imagine this scene. A secret agent walks toward a locked door. He opens his eye. A red laser scans across it. The machine beeps. And the door opens.
+
+Very cool. Very cinematic. And also... very Hollywood.
+
+Because in real life, iris recognition does not need a dramatic red laser that looks like it is about to toast your retina.
+
+What actually opens the door is mathematics. Not magic. Not Agent 007.
+
+Mathematics. Geometry. Signal processing. Binary codes. And probability.
+
+In one large deployment in the United Arab Emirates, billions of iris comparisons can be performed every day.
+
+And in large-scale analysis, researchers have studied around 200 billion comparisons between different iris patterns.
+
+Two hundred billion.
+
+That is the kind of number that makes a spreadsheet open once... and immediately reconsider its career.
+
+But here is the real question. How can a tiny region inside your eye... become a key to your identity?
+
+Today, we are going to open up the iris recognition pipeline. From a real eye image, to a binary code, and from that binary code... to a decision.
+
+Same person. Or not.
+
+So the whole algorithm can be seen as one long translation.
+
+First, biology becomes geometry. Then geometry becomes a signal. Then the signal becomes bits. And finally, the bits become probability.
+
+That is the path we are going to follow.

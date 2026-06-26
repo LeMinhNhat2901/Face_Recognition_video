@@ -1,0 +1,9 @@
+At this point, we have a clean iris strip. But here is the problem. On the screen, we have an iris strip. To a human, it still looks like a complicated texture. But for a computer, a strip of texture is still too much information. It has brightness. Noise. Tiny local patterns. Small distortions.
+
+So the algorithm needs to ask a more stable question. Not: "What is the exact brightness here?" But: "What is the local pattern doing here?" The tool used for that question is the Gabor wavelet. Think of a Gabor wavelet as a tiny wave pattern. It oscillates, but only inside a local window. Like a small magnifying glass
+
+that asks one question: "What kind of local pattern is happening here?" The Gabor filter scans across the iris strip. At each location, it produces a response. But the algorithm does not need to keep the whole image. It mainly cares about phase information. Phase tells us the state of the local wave response.
+
+Which direction is the pattern leaning? Which region of the phase plane does it fall into? And from that phase information, the algorithm quantizes the answer into bits. Not a long paragraph. Not a heavy image file. Just zeroes and ones. Gradually, the whole iris strip becomes a long binary sequence.
+
+This sequence is called an IrisCode. A biological pattern full of folds, streaks, and texture... has now become a string of bits.

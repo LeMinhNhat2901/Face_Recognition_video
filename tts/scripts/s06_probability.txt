@@ -1,0 +1,13 @@
+Now this may feel almost too simple. We reduced an eye to bits. Then we counted disagreements. So why should anyone trust this? The answer is not in the eye anymore. It is in probability. Why should counting bits be reliable? Imagine comparing two irises from two different people.
+
+If their IrisCodes are truly independent, then each bit comparison is like a coin toss. Same or different. Heads or tails. Almost random. So when we compare many bits, the fraction of disagreement should concentrate around fifty percent. In other words, different eyes tend to have a Hamming Distance near 0.5.
+
+This is where the binomial distribution enters. When you toss many coins, the results do not scatter randomly everywhere. They gather around the expected value. The same intuition applies here. But biology is not a perfect casino. Nearby iris structures are related. And Gabor filters can make nearby bits correlated.
+
+So the raw number of bits is not the same as the number of independent trials. The effective number of independent comparisons is smaller. That makes the real different-eye curve wider than the ideal independent-bit curve. In large-scale iris comparisons, different-eye comparisons form a distribution centered near 0.5.
+
+And the tails of that distribution drop very quickly. Extremely quickly. That means the chance that two different irises randomly produce unusually similar IrisCodes is very small. Not because the system "feels" they look different. But because probability says:
+
+"This similarity is far too unlikely to be random." That is the genius of the method. Iris recognition is not just image matching. It is a statistical test of independence. If two codes behave like random coin tosses, we say:
+
+different irises. If they agree much more than randomness would allow, we say: likely the same iris. And that is how a string of bits becomes an identity decision. No drama. No red laser. Just XOR, Hamming Distance, and a probability distribution quietly doing its job.

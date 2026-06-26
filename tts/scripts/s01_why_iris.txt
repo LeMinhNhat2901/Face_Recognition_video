@@ -1,0 +1,7 @@
+So why use the iris in the first place? Why not a face, a password, or a fingerprint? First, look at the eye. At the center, we have the pupil. The dark opening that expands and contracts to control incoming light. Around it is the iris. The colored ring between the pupil and the white part of the eye.
+
+From far away, the iris may look simple. Nothing too dramatic. But if we zoom in... it becomes a tiny biological landscape. There are folds. Ridges. Crypts. Fine streaks. Tiny structures that look as if nature gave a mathematician a paintbrush... and then told them to improvise. The important part is this:
+
+these patterns are highly distinctive. Even identical twins do not have identical irises. Even your left eye and your right eye are different patterns. So faces may look similar. Names may repeat. Passwords may be forgotten. But the iris has a naturally random structure that is extremely hard to imitate.
+
+That is why it is such a powerful biometric trait. Now the computer has a problem. How do we turn this complex biological texture... into something we can compare mathematically?

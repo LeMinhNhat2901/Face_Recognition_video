@@ -1,0 +1,9 @@
+So the full story is one long translation. We start with an eye image. We locate the iris. We unwrap it into a normalized strip. We ignore regions corrupted by eyelids, eyelashes, or reflections. We use Gabor wavelets to encode texture into an IrisCode. Then we use XOR and Hamming Distance to compare codes.
+
+Finally,
+
+probability tells us whether the similarity is random... or meaningful. Biology became geometry. Geometry became code. Code became probability. Iris recognition is not magic. It is biology meeting mathematics. Today, iris systems are also moving beyond the old "stop and stare" interface,
+
+toward recognition while people are moving, looking off-axis, or standing farther away. From stop and stare... to iris on the move. The window to your soul, with enough mathematics, becomes a key to your identity. And probability becomes identity. And next time you see a security camera... do not worry.
+
+It probably does not know what you are thinking. But with a good enough iris image, it may know... whether that eye is yours. Thank you for watching.

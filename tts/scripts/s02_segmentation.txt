@@ -1,0 +1,15 @@
+If biology is going to become geometry, the first question is: where exactly is the iris? The step sounds simple. Find the iris in the image. But simple is just the trap at the beginning. The computer must locate the inner boundary of the iris, where it meets the pupil. It must locate the outer boundary,
+
+where the iris meets the white part of the eye. It must detect eyelids. It must ignore reflections. And it must deal with eyelashes, which are basically tiny black intruders with excellent timing. The naive approach is tempting. Draw two circles. One around the pupil. One around the iris.
+
+Done.
+
+Unfortunately, real eyes did not sign a contract with high school geometry. The pupil is often not a perfect circle. The two boundaries are not always concentric. The outer iris boundary may be partly hidden by eyelids. And if we force everything into two perfect circles, we may extract the wrong data.
+
+So the algorithm needs something more flexible. This is where active contours appear. Imagine dropping a soft elastic loop onto the eye image. The loop is not fixed. It slides. It stretches. It contracts. It follows places where the image changes sharply. In plain English:
+
+it tries to cling to the real boundary. But the loop cannot wiggle randomly. It must stay smooth. It must close on itself. And it must be able to continue through parts that are hidden or interrupted. To do this, Daugman models the iris boundaries using discrete Fourier series.
+
+On screen, the idea is simpler than the symbols. Boundary samples become Fourier coefficients. Those coefficients behave like rotating vectors. And the rotating vectors reconstruct a smooth contour. This is just Fourier giving a flexible boundary a mathematical language. So instead of saying,
+
+"The iris is just two circles," the algorithm says, "Let the boundary bend with the data, but keep it smooth enough to trust." That is the first major step. Find the correct region. Because if we crop the wrong part of the eye, then every beautiful equation after that... is just being beautifully wrong.

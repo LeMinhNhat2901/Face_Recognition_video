@@ -1,0 +1,17 @@
+Now biology has become geometry, and geometry has become code. So what do we do with two codes? One comes from the probe eye image. The other comes from the database. But before we count disagreements, there is one very practical detail. The eye may be slightly rotated when captured.
+
+So even if two IrisCodes came from the same iris, their bits may be shifted around the circle. At shift zero, the disagreement can look too high. So the matcher tries a small set of circular shifts. The best alignment is the one that makes the disagreement count smallest.
+
+Here, a small shift drops the score from about point four four to about point one seven. The identity did not change. The alignment did. But not every bit deserves a vote. Some parts may be covered by eyelids. Some parts may be covered by eyelashes. Some parts may be corrupted by reflection or noise.
+
+So we apply the mask. Only bits that are valid in both images are counted. Now we use XOR. If two valid bits are the same,
+
+XOR gives zero.
+
+If they are different,
+
+XOR gives one.
+
+Finally, the full formula appears. It says the same thing the animation just showed: XOR the two codes. Keep only the bits allowed by both masks. Then divide the number of valid disagreements by the total number of valid bits. This is the Hamming Distance. If the score is below the threshold,
+
+the system accepts the match. For the same eye, one shift can suddenly make the codes line up. For a different eye, no shift really saves it. The disagreement stays close to chance. And that is the bridge to probability.

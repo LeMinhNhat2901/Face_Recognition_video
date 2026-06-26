@@ -203,6 +203,16 @@ cython_debug/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
 
+# Manim generated media
+media/Tex/*
+!media/Tex/.gitkeep
+media/texts/*
+!media/texts/.gitkeep
+media/images/*
+!media/images/.gitkeep
+media/videos/*
+!media/videos/.gitkeep
+
 # Ruff stuff:
 .ruff_cache/
 
@@ -216,3 +226,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Local TTS outputs and private voice references.
+tts/outputs/*
+!tts/outputs/.gitkeep
+tts/reference/*
+!tts/reference/.gitkeep
+
+# Temp review frames
+tmp_review_frames/
